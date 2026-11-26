@@ -1,0 +1,9 @@
+[
+  {"exp": "exp3", "model": "qwen3-14b", "tasks_file": "configs/exp3_tasks.txt",
+   "policies": "C0,C1,C3,C1s,C6,C3v,C5b,ORACLE", "seeds": "0,1,2"},
+  {"exp": "exp3_q36", "model": "qwen36-27b", "tasks_file": "configs/exp3_tasks.txt",
+   "policies": "C0,C1,C3,C1s,C6,C3v,C5b,ORACLE", "seeds": "0,1"},
+  {"exp": "exp1_src", "model": "qwen3-14b", "tasks_file": "configs/exp1b_tasks.txt", "policies": "SRC", "seeds": "0"},
+  {"exp": "exp1_src", "model": "qwen3-14b", "tasks_file": "configs/exp1_tasks.txt", "policies": "SRC", "seeds": "1"},
+  {"exp": "exp1_src_q36", "model": "qwen36-27b", "tasks_file": "configs/exp1_tasks.txt", "policies": "SRC", "seeds": "0"}
+]

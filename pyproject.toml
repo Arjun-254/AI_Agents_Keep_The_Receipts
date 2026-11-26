@@ -1,0 +1,11 @@
+[project]
+name = "keep-the-receipts"
+version = "0.1.0"
+description = "11-768 project: evidence ledger + stop gate under context compression on AppWorld."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "modal==1.5.5",          # same pin as HW2, known to work with infra/serving.py
+    "openai==2.54.0",        # client for the vLLM OpenAI-compatible endpoint
+    "python-dotenv==1.2.3",
+    "tqdm==4.67.3",
+]

@@ -1,0 +1,121 @@
+[
+ {
+  "exp": "exp1_src_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp1_src_q36_SRC_s0.txt",
+  "policies": "SRC",
+  "seeds": "0"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_C0_s0.txt",
+  "policies": "C0",
+  "seeds": "0"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_C0_s1.txt",
+  "policies": "C0",
+  "seeds": "1"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_C1_s0.txt",
+  "policies": "C1",
+  "seeds": "0"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_C1_s1.txt",
+  "policies": "C1",
+  "seeds": "1"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_C1s_s0.txt",
+  "policies": "C1s",
+  "seeds": "0"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_C1s_s1.txt",
+  "policies": "C1s",
+  "seeds": "1"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_C3_s0.txt",
+  "policies": "C3",
+  "seeds": "0"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_C3_s1.txt",
+  "policies": "C3",
+  "seeds": "1"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_C3v_s0.txt",
+  "policies": "C3v",
+  "seeds": "0"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_C3v_s1.txt",
+  "policies": "C3v",
+  "seeds": "1"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_C5b_s0.txt",
+  "policies": "C5b",
+  "seeds": "0"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_C5b_s1.txt",
+  "policies": "C5b",
+  "seeds": "1"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_C6_s0.txt",
+  "policies": "C6",
+  "seeds": "0"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_C6_s1.txt",
+  "policies": "C6",
+  "seeds": "1"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_ORACLE_s0.txt",
+  "policies": "ORACLE",
+  "seeds": "0"
+ },
+ {
+  "exp": "exp3_q36",
+  "model": "qwen36-27b",
+  "tasks_file": "configs/retry_q36/exp3_q36_ORACLE_s1.txt",
+  "policies": "ORACLE",
+  "seeds": "1"
+ }
+]

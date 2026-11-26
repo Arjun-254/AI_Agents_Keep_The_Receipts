@@ -1,0 +1,11 @@
+model,test,comparison,metric,diff,ci95_low,ci95_high,p,p_holm,supported
+Qwen3-14B,P1,C3 - C0,premature,-0.006,-0.083,0.062,0.946,1.0,False
+Qwen3-14B,P2a,C6 - C1s,success,0.009,-0.046,0.065,0.789,1.0,False
+Qwen3-14B,P2b,C3v - C1s,success,-0.065,-0.123,-0.006,0.033,0.132,False
+Qwen3-14B,P2c,C5b - C1s,success,0.003,-0.046,0.052,0.957,1.0,False
+Qwen3-14B,P3,ORACLE - C1s,success,0.074,0.025,0.13,0.0005,0.0025,True
+Qwen3.6-27B,P1,C3 - C0,premature,0.074,0.014,0.153,0.014,0.07,False
+Qwen3.6-27B,P2a,C6 - C1s,success,-0.019,-0.106,0.06,0.728,1.0,False
+Qwen3.6-27B,P2b,C3v - C1s,success,0.005,-0.051,0.06,0.989,1.0,False
+Qwen3.6-27B,P2c,C5b - C1s,success,0.014,-0.046,0.069,0.708,1.0,False
+Qwen3.6-27B,P3,ORACLE - C1s,success,0.014,-0.037,0.069,0.669,1.0,False

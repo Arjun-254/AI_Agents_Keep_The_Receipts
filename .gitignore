@@ -1,0 +1,29 @@
+# ---- secrets: never commit ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.modal.toml
+credentials*.json
+*secret*
+
+# ---- python / tooling ----
+.venv/
+.venv-appworld/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ---- large or licensed data ----
+outputs/
+data/
+# AppWorld data is licensed: never commit or redistribute it unencrypted
+appworld_root/
+private/
+# internal planning doc: paraphrases AppWorld test tasks and lists their ground-truth stats
+explanation+plan.md
+
+# ---- OS ----
+.DS_Store
+*.DS_Store
